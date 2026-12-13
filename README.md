@@ -16,8 +16,6 @@
 <img height="160" src="https://streak-stats.demolab.com/?user=Joseph25Rejo" alt="Contribution streak">
 </p>
 
-<p align="center"><img width="100%" src="https://ghchart.rshah.org/B28F4E/Joseph25Rejo" alt="Contribution chart for the last year"></p>
-
 ## 🚀 Projects
 
 <table>
